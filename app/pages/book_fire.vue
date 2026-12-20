@@ -15,21 +15,7 @@
           <div class="mb-3 d-grid">
             <a href="https://alpinabook.ru/catalog/book-torzhokskie-ubiystva/?offerId=108860" target="_blank" class="btn btn-primary btn-lg">Купить бумажную, электронную, аудио книгу</a>
           </div>
-          <div>ЛитРес: Издательство, 2021 г.</div>
-          <div>ЭКСМО, 2023г.</div>
-          <hr class="my-4 py-0">
-
-          <h4>Купить бумажную книгу</h4>
-          <BuyBook shop="Ozon" url="https://ozon.ru/t/dDZr7RV" />
-          <BuyBook shop="Буквоед" url="https://www.bookvoed.ru/product/skvoz-ogon-6788029" />
-          <BuyBook shop="Book24" url="https://book24.ru/product/skvoz-ogon-6788029/" />
-          <BuyBook shop="Читай-Город" url="https://www.chitai-gorod.ru/product/skvoz-ogon-3012358?productShelf&shelfIndex=0&productIndex=0" />
-          <BuyBook shop="Wildberries" url="https://www.wildberries.ru/catalog/192138568/detail.aspx" />
-          <BuyBook shop="ЭКСМО" url="https://eksmo.ru/book/skvoz-ogon-ITD1335131/" />
-          <hr class="my-4 py-0">
-
-          <h4>Скачать электронную книгу</h4>
-          <BuyBook shop="Litres.ru" url="https://www.litres.ru/evgeniya-ovchinnikova/skvoz-ogon/" />
+          <div>Альпина Проза, 2026.</div>
           <hr class="my-4 py-0">
         </div>
 
