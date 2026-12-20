@@ -2,4 +2,4 @@
 
 nvm use 24
 npm run generate
-rsync -azv .output/public/ static@arch:/home/static/ovchinnikova.ru/
+rsync -azv .output/public/ ovchinnikova@pets:/home/ovchinnikova/ovchinnikova.ru/

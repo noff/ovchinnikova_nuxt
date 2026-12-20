@@ -26,6 +26,13 @@
               <a href="https://t.me/pisatel_ovchinnikova" target="_blank">@pisatel_ovchinnikova</a>
             </div>
           </div>
+          <div class="d-flex align-items-center mb-5">
+            <div class="me-3"><img src="~/assets/images/icons/social/tg.svg" alt="Макс" width="64" /></div>
+            <div>
+              <h3 class="text-dark mb-0">Telegram</h3>
+              <a href="https://max.ru/join/Py6jUbnoFpJl0kx11Y1qD9fhXoywIi4fZBj2rmk-IYA" target="_blank">Писатель Овчинникова</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>

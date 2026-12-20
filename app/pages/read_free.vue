@@ -12,6 +12,10 @@
       <div class="row">
         <div class="col">
           <hr class="mb-5">
+          <FreeBook url="https://unost.org/authors/ohotniczy-za-severnym-siyaniem/"
+                    title="Охотницы за северным сиянием"
+                    details='Рассказ в журнале "Юность"'
+          />
           <FreeBook url="http://kniguru.info/korotkiy-spisok-sedmogo-sezona/4770-2"
                     title="Рассказы"
                     details="Часть рассказов из сборника «Мортал комбат и другие 90-е» в списке финалистов на сайте конкурса «Книгуру»."

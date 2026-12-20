@@ -12,6 +12,9 @@
           <div class="mb-3 d-grid">
             <a href="https://www.litres.ru/static/or4/view/or.html?baseurl=/pub/t/66483860.&art=66483860&trials=1&user=412063754&file=89447522&buser=1&price=224.10&texttrialbutton=Запросить&uilang=ru&catalit2&half=1&track_reading&friendly_url=%2Fevgeniya-ovchinnikova%2Fskvoz-ogon%2F" target="_blank" class="btn btn-primary btn-lg">Читать отрывок</a>
           </div>
+          <div class="mb-3 d-grid">
+            <a href="https://alpinabook.ru/catalog/book-torzhokskie-ubiystva/?offerId=108860" target="_blank" class="btn btn-primary btn-lg">Купить бумажную, электронную, аудио книгу</a>
+          </div>
           <div>ЛитРес: Издательство, 2021 г.</div>
           <div>ЭКСМО, 2023г.</div>
           <hr class="my-4 py-0">
